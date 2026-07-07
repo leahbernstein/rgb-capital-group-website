@@ -1,8 +1,17 @@
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Features from "@/components/Features";
+import Bio from "@/components/Bio";
+import Footer from "@/components/Footer";
+
 export default function Home() {
   return (
-    <main>
-      <h1>RGB Capitol Group</h1>
-      <p>Welcome to our website.</p>
-    </main>
-  )
+    <>
+      <Header />
+      <Hero />
+      <Features />
+      <Bio />
+      <Footer />
+    </>
+  );
 }
