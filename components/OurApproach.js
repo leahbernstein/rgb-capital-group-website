@@ -23,7 +23,7 @@ const STRATEGIES = [
 
 export default function OurApproach() {
   return (
-    <section className="bg-white py-20 md:py-28">
+    <section id="approach" className="scroll-mt-[104px] bg-white py-20 md:py-28">
       <div className="mx-auto max-w-[1400px] px-6 sm:px-10">
         <Reveal>
           <p className="text-sm font-medium uppercase tracking-widest text-muted">

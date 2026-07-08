@@ -9,9 +9,10 @@ export default function Hero() {
         md:min-h-[600px] lg:min-h-[680px] xl:min-h-[760px] 2xl:min-h-[860px]"
     >
       <Image
-        src="/images/lighthouse.jpg"
+        src="/images/hero-lighthouse.jpg"
         alt="Lighthouse on the coast at sunset"
         fill
+        sizes="100vw"
         priority
         className="object-cover"
       />
@@ -19,7 +20,7 @@ export default function Hero() {
 
       <div className="relative z-10 mx-auto max-w-[1200px] px-6 py-20">
         <div className="max-w-[620px]">
-          <h1 className="mb-3 text-3xl font-bold leading-tight text-[#2b2b2b] md:text-[40px]">
+          <h1 className="mb-3 font-serif text-4xl leading-tight text-[#2b2b2b] md:text-6xl">
             Retire With Confidence.
             <br />
             Protect What You&apos;ve Earned.
@@ -28,10 +29,10 @@ export default function Hero() {
             Plan for retirement with an active, risk-managed approach.
           </p>
           <div className="flex flex-wrap gap-3.5">
-            <Button href="#contact" variant="dark">
+            <Button href="/contact#schedule" variant="dark">
               Book A Free Consultation
             </Button>
-            <Button href="#insights" variant="outline">
+            <Button href="/insights/blog" variant="outline">
               Weekly Market Insight
             </Button>
           </div>

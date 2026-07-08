@@ -1,16 +1,17 @@
 const FOOTER_COLUMNS = [
   {
-    label: "Features",
-    links: ["Core Features", "Pro Experience", "Integrations"],
-  },
-  {
     label: "Resources",
-    links: ["Blog", "Events", "Market Monitor Tools", "Bond/Income Dashboard"],
+    links: [
+      { text: "Blog", href: "/insights/blog" },
+      { text: "Events", href: "/insights/events" },
+      { text: "Market Monitor Tools", href: "/insights/tools" },
+      { text: "Bond/Income Dashboard", href: "/insights/tools" },
+    ],
   },
   {
     label: "About",
     links: [
-      { text: "Contact", href: "#" },
+      { text: "Contact", href: "/contact" },
       { text: "Client Login", href: "/login" },
       { text: "ADV Form", href: "#" },
       { text: "Privacy Policy", href: "#" },
@@ -20,8 +21,8 @@ const FOOTER_COLUMNS = [
 
 export default function Footer() {
   return (
-    <footer id="insights" className="bg-footer px-6 py-14 text-footer-text">
-      <div className="mx-auto grid max-w-[1200px] gap-8 md:grid-cols-[1.6fr_1fr_1fr_1fr]">
+    <footer className="bg-footer px-6 py-14 text-footer-text">
+      <div className="mx-auto grid max-w-[1200px] gap-8 md:grid-cols-[1.6fr_1fr_1fr]">
         <div>
           <h4 className="mb-4 text-[17px] font-bold text-white">RGB Capital Group</h4>
           <p className="mb-3.5 text-[13px] font-bold text-white">Contact</p>

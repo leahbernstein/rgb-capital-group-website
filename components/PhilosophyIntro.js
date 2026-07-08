@@ -3,7 +3,7 @@ import ValuesGrid from "./ValuesGrid";
 
 export default function PhilosophyIntro() {
   return (
-    <section className="bg-[#EEEEEE] py-20 md:py-28">
+    <section id="investment-philosophy" className="scroll-mt-[104px] bg-[#EEEEEE] py-20 md:py-28">
       <div className="mx-auto max-w-[1400px] px-6 sm:px-10">
         <Reveal>
           <p className="text-sm font-medium uppercase tracking-widest text-muted">
@@ -15,7 +15,7 @@ export default function PhilosophyIntro() {
           <h1 className="mt-4 font-serif text-4xl leading-tight text-[#2b2b2b] md:text-6xl">
             Capital grows best
             <br className="hidden md:block" />
-            when it is first <span className="text-accent">protected</span>.
+            when it is first protected.
           </h1>
         </Reveal>
 

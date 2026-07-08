@@ -8,6 +8,7 @@ const FEATURES = [
       "We take an active approach to investment management with a primary goal of preserving our clients' capital and managing their financial risk.",
     image: "/images/who-we-are.jpg",
     imageAlt: "Hands forming a paper chain",
+    href: "/about",
   },
   {
     title: "What We Do",
@@ -15,6 +16,7 @@ const FEATURES = [
       "The strategies of Capital Preservation and Managing Financial Risk are core goals to RGB Capital Group's investment approach.",
     image: "/images/what-we-do.jpg",
     imageAlt: "Market chart screens",
+    href: "/philosophy#approach",
   },
   {
     title: "Why Choose Us",
@@ -22,6 +24,7 @@ const FEATURES = [
       "Preserving capital during market downturns creates opportunity to create wealth.",
     image: "/images/why-choose-us.jpg",
     imageAlt: "Team working on laptops",
+    href: "/philosophy#investment-philosophy",
   },
 ];
 
@@ -41,6 +44,7 @@ export default function Features() {
                 src={feature.image}
                 alt={feature.imageAlt}
                 fill
+                sizes="(min-width: 768px) 33vw, 100vw"
                 className="object-cover transition-transform duration-500 ease-out group-hover:scale-110"
               />
             </div>
@@ -48,7 +52,7 @@ export default function Features() {
             <h3 className="mt-5 px-6 text-2xl font-bold">{feature.title}</h3>
             <p className="mt-2 px-6 text-base text-muted">{feature.description}</p>
             <div className="mt-2 px-6">
-              <LearnMore href="#about" />
+              <LearnMore href={feature.href} />
             </div>
           </article>
         ))}

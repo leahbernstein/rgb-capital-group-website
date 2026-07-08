@@ -24,6 +24,7 @@ export default function Bio() {
             src="/images/robert-bernstein.jpg"
             alt="Robert Bernstein"
             fill
+            sizes="(min-width: 768px) 320px, 220px"
             className="object-cover"
           />
         </div>
