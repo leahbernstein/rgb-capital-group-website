@@ -19,7 +19,7 @@ export default function Hero() {
 
 
       <div className="relative z-10 mx-auto max-w-[1200px] px-6 py-20">
-        <div className="max-w-[620px]">
+        <div className="max-w-[800px]">
           <h1 className="mb-3 font-serif text-4xl leading-tight text-[#2b2b2b] md:text-6xl">
             Retire With Confidence.
             <br />

@@ -82,16 +82,16 @@ export default function ContactPage() {
 
           {/*
             Swap the src below for your real Calendly (or other scheduler) embed link,
-            e.g. https://calendly.com/your-handle/consultation?embed_domain=...&embed_type=Inline
+            e.g. https://calendly.com/rgbcapitalgroup
           */}
           <Reveal delay={100} className="mt-8">
             <div className="overflow-hidden rounded-md border border-line">
               <iframe
-                src="https://calendly.com/your-handle/consultation"
+                src="https://calendly.com/rgbcapitalgroup"
                 title="Schedule a consultation"
                 loading="lazy"
                 className="w-full"
-                style={{ height: 700, border: "none" }}
+                style={{ height: 900, border: "none" }}
               />
             </div>
           </Reveal>
