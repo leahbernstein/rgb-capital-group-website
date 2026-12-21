@@ -13,8 +13,8 @@ const FOOTER_COLUMNS = [
     links: [
       { text: "Contact", href: "/contact" },
       { text: "Client Login", href: "/login" },
-      { text: "ADV Form", href: "#" },
-      { text: "Privacy Policy", href: "#" },
+      { text: "ADV Form Part 2", href: "https://static.fmgsuite.com/media/documents/9464fa7f-9407-43cc-83cf-c16689064c80.pdf" },
+      { text: "Privacy Policy", href: "https://static.fmgsuite.com/media/documents/bca3d0b4-83d1-49a6-a6f6-1541b5666a68.pdf" },
     ],
   },
 ];

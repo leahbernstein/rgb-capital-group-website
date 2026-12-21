@@ -6,7 +6,7 @@ import OurApproach from "@/components/OurApproach";
 export const metadata = {
   title: "Investment Philosophy | RGB Capital Group",
   description:
-    "Capital grows best when it is first protected — explore RGB Capital Group's investment philosophy and approach.",
+    "Capital grows best when it is protected — explore RGB Capital Group's investment philosophy and approach.",
 };
 
 export default function PhilosophyPage() {

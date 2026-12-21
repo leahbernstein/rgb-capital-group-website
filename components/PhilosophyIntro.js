@@ -15,7 +15,7 @@ export default function PhilosophyIntro() {
           <h1 className="mt-4 font-serif text-4xl leading-tight text-[#2b2b2b] md:text-6xl">
             Capital grows best
             <br className="hidden md:block" />
-            when it is first protected.
+            protected.
           </h1>
         </Reveal>
 
